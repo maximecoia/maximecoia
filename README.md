@@ -10,7 +10,7 @@
 
 I left banking to build technical depth from scratch. I am heading to ML
 systems, the layer where the question is no longer whether a model is correct
-but what it costs to run. I start at 42 Marseille on 9 November 2026.
+but what it costs to run. I joined 42 Marseille on 9 November 2026.
 
 Writing code got cheap. Knowing whether the code is right did not. So every
 check I write is broken on purpose before I trust it.
@@ -30,7 +30,9 @@ inference and a contribution to the vLLM organisation.
   written before the model, decides.
 * **Measured inference.** 40 exercises, from timing that ignores warm-up to
   prefill and decode, the KV cache, quantisation, and the point where a served
-  model breaks under load. [Phase page](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/ms-01-inference/README.md)
+  model breaks under load. [Phase page](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/ms-03-inference-basics/README.md)
+* **The 42 common core.** libft, ft_printf, get_next_line and push_swap,
+  validated at defense and published as handed in. [The C phase](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/ms-01-c-core/README.md)
 
 **[unix-toolbox](https://github.com/maximecoia/unix-toolbox)** · C99, POSIX, CI
 
@@ -47,9 +49,10 @@ Unix utilities rebuilt in C, small enough to read end to end: `mini_echo`,
 
 ## Now
 
-L2: the throughput and latency curve of an inference server, published as a
-write-up before school starts. In parallel, the 42 C projects, kept private
-under the school's charter. [Live progress](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/ms-01-inference/README.md#what-to-do-in-order)
+The 42 common core. The first block, libft to push_swap, is validated. Next
+come Born2beroot, NetPractice and the Python piscine. In parallel, L2: the
+throughput and latency curve of an inference server, published as a
+write-up. [Live progress](https://github.com/maximecoia/learning_tree-ML-systems#where-the-work-stands)
 
 ## Background
 
