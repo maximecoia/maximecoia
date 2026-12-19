@@ -31,8 +31,9 @@ inference and a contribution to the vLLM organisation.
 * **Measured inference.** 40 exercises, from timing that ignores warm-up to
   prefill and decode, the KV cache, quantisation, and the point where a served
   model breaks under load. [Phase page](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/ms-03-inference-basics/README.md)
-* **The 42 common core.** libft, ft_printf, get_next_line and push_swap,
-  validated at defense and published as handed in. [The C phase](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/ms-01-c-core/README.md)
+* **The 42 common core.** libft, ft_printf, get_next_line, push_swap,
+  Born2beroot, NetPractice and the first four Python modules, validated by
+  the school and published as handed in. [The projects](https://github.com/maximecoia/learning_tree-ML-systems#the-42-common-core)
 
 **[unix-toolbox](https://github.com/maximecoia/unix-toolbox)** · C99, POSIX, CI
 
@@ -49,15 +50,16 @@ Unix utilities rebuilt in C, small enough to read end to end: `mini_echo`,
 
 ## Now
 
-The 42 common core. The first block, libft to push_swap, is validated. Next
-come Born2beroot, NetPractice and the Python piscine. In parallel, L2: the
-throughput and latency curve of an inference server, published as a
-write-up. [Live progress](https://github.com/maximecoia/learning_tree-ML-systems#where-the-work-stands)
+At 42, the Python piscine: modules 00 to 03 and the first exam are
+validated. On the roadmap, the next piece is operations: serve a model with
+llama-server, break it on purpose, alert on it, and publish the post-mortem.
+[Live progress](https://github.com/maximecoia/learning_tree-ML-systems#where-the-work-stands)
 
 ## Background
 
-Seven months building a financial-education product on my own, then eight
-months as a banking advisor at BNP Paribas.
+Seven months on KODA, an app to learn personal finance that I designed
+alone and could not build, then eight months as a banking advisor at BNP
+Paribas. Student ambassador at 42 Marseille since December 2026.
 
 [LinkedIn](https://www.linkedin.com/in/maxime-coia/) ·
 [X](https://x.com/MaximeCoia) ·
