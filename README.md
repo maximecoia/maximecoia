@@ -2,65 +2,50 @@
 
 # Maxime Coia
 
-**Learning to run models, from the bottom of the stack.**
+**Linux, networks and C, on the way to running models in production.**
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,c,bash,linux,git,githubactions" alt="Python, PyTorch, C, Bash, Linux, Git and GitHub Actions">
+<img src="https://skillicons.dev/icons?i=linux,debian,bash,c,py,pytorch,git,githubactions" alt="Linux, Debian, Bash, C, Python, PyTorch, Git and GitHub Actions">
 
 </div>
 
-I left banking to build technical depth from scratch. I am heading to ML
-systems, the layer where the question is no longer whether a model is correct
-but what it costs to run. I joined 42 Marseille on 9 November 2026.
+I am a student at 42 Marseille, and a former bank advisor. I am heading to
+infrastructure for machine learning, where the question is no longer whether a
+model is correct but what it costs to run and what happens when it breaks.
 
-Writing code got cheap. Knowing whether the code is right did not. So every
-check I write is broken on purpose before I trust it.
+**Looking for an SRE or infrastructure internship**, once the 42 common core
+is complete. I estimate that between May and July 2027.
 
-## Selected work
+## Start here
 
-**[learning_tree-ML-systems](https://github.com/maximecoia/learning_tree-ML-systems)** · Python, PyTorch
+| Project | What it shows |
+|---|---|
+| **[Born2beroot](https://github.com/maximecoia/learning_tree-ML-systems/tree/main/ms-02-python-sysadmin/sh-01-b2br)** | A Debian server installed by hand: LUKS and LVM partitions, SSH without root login, a firewall with one open port, sudo logging, and a Bash monitoring script run by cron. |
+| **[unix-toolbox](https://github.com/maximecoia/unix-toolbox)** | `echo`, `cat`, `cp` and `wc` rebuilt in C on system calls. CI cuts writes to one byte and makes reads fail with `EIO`. Out of 14 bugs added on purpose, the tests [catch 13](https://github.com/maximecoia/unix-toolbox#what-the-tests-prove). |
+| **[A GPT trained on Jules Verne](https://github.com/maximecoia/learning_tree-ML-systems/tree/main/ms-00-foundations/l1-01-gpt-corpus)** | 164,065 parameters, attention written by hand, 69 seconds of training on a laptop CPU. Dev loss 1.7480, against 2.3928 for a counted bigram. Data, configuration and weights are published, so you can replay it. |
 
-A public roadmap toward ML systems, from a GPT written by hand to measured
-inference and a contribution to the vLLM organisation.
+## The rest of the work
 
-* **L1, a GPT trained by hand.** A character-level model trained on Jules
-  Verne, attention written from scratch. 164,065 parameters, 69 seconds on a
-  laptop CPU. [Write-up](https://github.com/maximecoia/learning_tree-ML-systems#phase-0-a-gpt-trained-by-hand)
-* **Graded before it existed.** Its dev loss is 1.7480, against 2.3928 for a
-  counted bigram. A [black-box acceptance test](https://github.com/maximecoia/learning_tree-ML-systems#the-acceptance-test),
-  written before the model, decides.
-* **Measured inference.** 40 exercises, from timing that ignores warm-up to
-  prefill and decode, the KV cache, quantisation, and the point where a served
-  model breaks under load. [Phase page](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/ms-03-inference-basics/README.md)
-* **The 42 common core.** libft, ft_printf, get_next_line, push_swap,
-  Born2beroot, NetPractice and the first four Python modules, validated by
-  the school and published as handed in. [The projects](https://github.com/maximecoia/learning_tree-ML-systems#the-42-common-core)
+**[learning_tree-ML-systems](https://github.com/maximecoia/learning_tree-ML-systems)**
+is the public record of my roadmap, kept as the work happens.
 
-**[unix-toolbox](https://github.com/maximecoia/unix-toolbox)** · C99, POSIX, CI
-
-Unix utilities rebuilt in C, small enough to read end to end: `mini_echo`,
-`mini_cat`, `mini_cp`, `mini_wc`.
-
-* **Where naive C breaks.** Partial writes, EOF and failing reads, tested in CI
-  on Linux and macOS.
-* **Tests that can fail.** The utilities were broken on purpose fourteen ways,
-  and thirteen are caught. [What the tests prove](https://github.com/maximecoia/unix-toolbox#what-the-tests-prove)
-* **Faults a shell cannot cause.** System calls are redirected at compile time,
-  so every write is cut to one byte and `mini_cp` reads fail with `EIO` or
-  `EINTR`.
+* **[42 common core](https://github.com/maximecoia/learning_tree-ML-systems#the-42-common-core).**
+  libft, ft_printf, get_next_line, push_swap, Born2beroot and NetPractice,
+  validated by the school, and the first six modules of the Python piscine.
+* **[Measured inference](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/ms-03-inference-basics/README.md).**
+  40 exercises: timing without being fooled by warm-up, prefill and decode, the
+  KV cache, quantization, and the point where a served model breaks under load.
+* **[Decisions](https://github.com/maximecoia/learning_tree-ML-systems/blob/main/DECISIONS.md).**
+  What changed in the roadmap, and the evidence behind each change.
 
 ## Now
 
-At 42, the Python piscine: modules 00 to 03 and the first exam are
-validated. On the roadmap, the next piece is operations: serve a model with
-llama-server, break it on purpose, alert on it, and publish the post-mortem.
-[Live progress](https://github.com/maximecoia/learning_tree-ML-systems#where-the-work-stands)
+At 42, the Python piscine. On the roadmap, operations: serve a model on
+Kubernetes, watch it with Prometheus, break it on purpose, and publish the
+post-mortem. [Live progress](https://github.com/maximecoia/learning_tree-ML-systems#where-the-work-stands)
 
-## Background
+## Contact
 
-Seven months on KODA, an app to learn personal finance that I designed
-alone and could not build, then eight months as a banking advisor at BNP
-Paribas. Student ambassador at 42 Marseille since December 2026.
-
+[Email](mailto:coiamaxime@gmail.com) ·
 [LinkedIn](https://www.linkedin.com/in/maxime-coia/) ·
-[X](https://x.com/MaximeCoia) ·
-coiamaxime@gmail.com
+[Site](https://portfolio-mu-peach-72.vercel.app) ·
+[X](https://x.com/MaximeCoia)
